@@ -35,7 +35,7 @@ A compute module with eMMC is flashed over USB. Put the carrier in boot mode, ru
 
 Raspberry Pi OS Lite (64-bit, Trixie) and ARK-OS, at the versions pinned in `versions.env`. `/etc/ark-os-image.json` records what built the image.
 
-The default camera is the Raspberry Pi Camera Module 3 (IMX708). For another camera, change the `dtoverlay=imx708` lines in `/boot/firmware/config.txt` (`imx219` = Camera Module 2, `imx477` = HQ).
+The default camera is the Raspberry Pi Camera Module 3 (IMX708). For another camera, pick each port's sensor on ARK-UI's Video page and reboot, or change the `dtoverlay=imx708` lines in `/boot/firmware/config.txt` (`imx219` = Camera Module 2, `imx477` = HQ).
 
 ### Carrier notes
 
